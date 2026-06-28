@@ -1,0 +1,120 @@
+@import "tailwindcss";
+
+/* Personalizaciones adicionales */
+@layer base {
+  * {
+    border-color: rgba(51, 65, 85, 0.5); /* Color de borde por defecto */
+  }
+  body {
+    background-color: #0f172a; /* bg-background */
+    color: #f1f5f9; /* text-foreground */
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+@layer utilities {
+  .animate-gradient {
+    background-size: 200% 200%;
+    animation: gradient 6s ease infinite;
+  }
+  
+  @keyframes gradient {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+  
+  .glass-effect {
+    @apply backdrop-blur-md bg-white/10 border border-white/20 shadow-lg;
+  }
+
+  /* Utilidades personalizadas */
+  .border-border {
+    border-color: rgba(51, 65, 85, 0.5);
+  }
+  
+  .bg-background {
+    background-color: #0f172a;
+  }
+  
+  .text-foreground {
+    color: #f1f5f9;
+  }
+
+  /* Animaciones adicionales */
+  .animate-slide-up {
+    animation: slideUp 0.5s ease-out;
+  }
+  
+  .animate-slide-down {
+    animation: slideDown 0.5s ease-out;
+  }
+  
+  .animate-fade-in {
+    animation: fadeIn 0.5s ease-out;
+  }
+  
+  .animate-pulse-slow {
+    animation: pulse 3s ease-in-out infinite;
+  }
+  
+  .animate-bounce-slow {
+    animation: bounce 2s infinite;
+  }
+  
+  .animate-shimmer {
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.1), transparent);
+    background-size: 200% 100%;
+    animation: shimmer 2s linear infinite;
+  }
+
+  @keyframes slideUp {
+    0% { transform: translateY(20px); opacity: 0; }
+    100% { transform: translateY(0); opacity: 1; }
+  }
+  
+  @keyframes slideDown {
+    0% { transform: translateY(-20px); opacity: 0; }
+    100% { transform: translateY(0); opacity: 1; }
+  }
+  
+  @keyframes fadeIn {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+  }
+  
+  @keyframes shimmer {
+    0% { background-position: -200% 0; }
+    100% { background-position: 200% 0; }
+  }
+
+  /* Utilidades de color personalizadas */
+  .bg-primary-500\/20 {
+    background-color: rgba(99, 102, 241, 0.2);
+  }
+  
+  .bg-success-500\/20 {
+    background-color: rgba(34, 197, 94, 0.2);
+  }
+  
+  .bg-danger-500\/20 {
+    background-color: rgba(239, 68, 68, 0.2);
+  }
+  
+  .bg-accent-500\/20 {
+    background-color: rgba(16, 185, 129, 0.2);
+  }
+  
+  .bg-warning-500\/20 {
+    background-color: rgba(245, 158, 11, 0.2);
+  }
+
+  /* Sombras personalizadas */
+  .shadow-primary-500\/30 {
+    box-shadow: 0 4px 6px -1px rgba(99, 102, 241, 0.3);
+  }
+  
+  .shadow-primary-500\/10 {
+    box-shadow: 0 4px 6px -1px rgba(99, 102, 241, 0.1);
+  }
+}
